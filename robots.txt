@@ -1,0 +1,14 @@
+# robots.txt for WeaveHarmony
+
+User-agent: *
+Allow: /
+
+# Disallow admin or private files (if any)
+# Disallow: /admin/
+
+# Sitemap location
+Sitemap: https://weaveharmony.com/sitemap.xml
+
+# Crawl delay (optional, can help prevent server overload)
+Crawl-delay: 1
+
